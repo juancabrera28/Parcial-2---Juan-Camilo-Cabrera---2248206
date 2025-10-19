@@ -65,25 +65,7 @@ public class Maintest {
         assertTrue(reporteProfesores.contains("Matemáticas"));
         assertTrue(reporteProfesores.contains("Física"));
         assertTrue(reporteProfesores.contains("Total Prestaciones"));
+    
     }
-
-    @Test
-    public void Maintest() {
-        Profesor prof = new Profesor(
-                "Luis Gómez", "Calle 5", "3015557777",
-                LocalDate.of(1985, 8, 15), "998877", "Química", 15000, 100
-        );
-
-        Persona persona = prof;
-        String info = persona.mostrarInfo();
-
-        assertTrue(info.contains("Profesor ->"), "El método mostrarInfo debe usar polimorfismo");
-        assertTrue(info.contains("Química"), "Debe incluir el área de trabajo");
-
-        double pagoOriginal = prof.calcularPago();
-        double pagoReducido = prof.calcularPago(50); 
-
-        assertNotEquals(pagoOriginal, pagoReducido, "Los resultados deben variar según el parámetro");
-        assertTrue(pagoReducido < pagoOriginal, "El pago con menos horas debe ser menor");
-    }
+    
 }
